@@ -1,0 +1,4 @@
+# IT Information
+
+* [Outlook reservation guide](http://www.ips.unibe.ch/unibe/portal/fak_naturwis/d_dbio/c_ipflanz/content/e68455/e363208/e672294/e672300/OutlookReservationGuide_eng.pdf)
+* Printing under Windows
