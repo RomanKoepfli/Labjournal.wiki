@@ -6,5 +6,5 @@
 
 ## Tutorials:
 * [Windows 10](http://www.ips.unibe.ch/services/it/tutorials/index_eng.html)
-* [Anleitungen der ID](https://tutorials.id.unibe.ch/de/)
+* [Manuals of the ID](https://tutorials.id.unibe.ch/de/)
 
